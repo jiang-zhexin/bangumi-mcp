@@ -6,7 +6,7 @@
     "directory": "./public",
     "html_handling": "drop-trailing-slash",
   },
-  "compatibility_date": "2026-10-01",
+  "compatibility_date": "2026-11-24",
   "compatibility_flags": ["global_fetch_strictly_public"],
   "workers_dev": false,
   "minify": true,
