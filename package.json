@@ -4,28 +4,34 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "dev": "cf dev",
     "fmt": "oxfmt",
     "gen:api": "openapi-typescript",
-    "gen:cf-type": "wrangler types",
+    "gen:cf-type": "cf types",
     "lint": "oxlint",
     "type-check": "tsc"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "^1.3.0",
-    "@modelcontextprotocol/server": "^2.4.0",
-    "@valibot/to-json-schema": "^1.8.0",
-    "hono": "^4.13.22",
+    "@cloudflare/workers-oauth-provider": "^1.4.2",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "@valibot/to-json-schema": "^1.8.1",
+    "hono": "^5.0.1",
     "openapi-fetch": "^0.17.0",
-    "valibot": "^1.5.0"
+    "valibot": "^1.6.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.7",
-    "openapi-typescript": "7.13.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "@cloudflare/vite-plugin": "^2.0.1",
+    "@types/node": "^26.6.11",
+    "cf": "^1.0.0",
+    "openapi-typescript": "^7.13.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^6.0.3",
-    "wrangler": "^4.168.0"
+    "vite": "^8.4.2"
+  },
+  "allowScripts": {
+    "workerd": false
   }
 }
